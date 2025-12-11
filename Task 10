@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.box1 { background: lightblue; padding: 10px; }
+.box2 { background: lightgreen; padding: 10px; }
+.box3 { background: pink; padding: 10px; }
+.box4 { background: orange; padding: 10px; }
+.box5 { background: violet; padding: 10px; }
+
+input[type="text"] { border: 2px solid blue; }
+input[type="email"] { border: 2px solid green; }
+input[type="password"] { border: 2px solid red; }
+button[type="submit"] { background: black; color: white; }
+
+#title { color: red; font-size: 30px; }
+#note { color: purple; }
+#end { color: gray; }
+
+h2, p, ul { font-family: Arial; }
+</style>
+</head>
+
+<body>
+
+<h1 id="title">CSS Tasks</h1>
+
+<div class="box1">Box 1</div>
+<div class="box2">Box 2</div>
+<div class="box3">Box 3</div>
+<div class="box4">Box 4</div>
+<div class="box5">Box 5</div>
+
+<h2>Form</h2>
+<form>
+  <input type="text" placeholder="Name"><br><br>
+  <input type="email" placeholder="Email"><br><br>
+  <input type="password" placeholder="Password"><br><br>
+  <button type="submit">Submit</button>
+</form>
+
+<p id="note">This is a note styled using an ID.</p>
+<p id="end">End text using ID.</p>
+
+<h2>Group Selector Example</h2>
+<p>This paragraph is styled.</p>
+<ul>
+  <li>Item 1</li>
+  <li>Item 2</li>
+</ul>
+
+</body>
+</html>
